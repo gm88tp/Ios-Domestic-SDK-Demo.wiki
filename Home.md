@@ -33,11 +33,7 @@
 
 **1、在工程的 Build Setting 中找到 Other Linker Flags 添加  -ObjC**
 
-/Users/rosehyird/Documents/iOS-work/IOS-SDK-H5-Global/docs/p/p1.png
-
 **2、在工程的 Build Setting 中找到 Enable Bitcode  设置成NO**
-
-![p2](/Users/rosehyird/Documents/iOS-work/IOS-SDK-H5-Global/docs/p/p2.png)
 
 **3、由于iOS 9 改为https，如果您的项目有使用http，可在Info.plist中添加如下代码：**（右键Info.plist用source code打开）
 
@@ -47,11 +43,7 @@
 </dict> 
 ```
 
-**4、如有游戏需要推送，请开启推送Capabilities中打开Background Modes（勾选Remote notifications）和Push Notifications**如下图所示：
-
-![p3](p/p3.png)
-
-![p4](p/p4.png)
+**4、如有游戏需要推送，请开启推送Capabilities中打开Background Modes（勾选Remote notifications）和Push Notifications**
 
 **5、Info.plist文件配置，此配置项是为了line，Facebook，Google登录**
 
